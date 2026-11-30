@@ -1,6 +1,6 @@
 # License — Core IP, All Rights Reserved
 
-Copyright © 2023–2026 ~C4Chaos. All rights reserved.
+Copyright © 2023–2026 ~C4Chaos (A Centaur Production). All rights reserved.
 
 The Yellow Rav3n character, her likeness and design (including the
 Wingspan tattoo design and the Wingspan kamon emblem), her name and
@@ -39,3 +39,5 @@ Reserved
 core is a deliberate exception to the author's house default
 (CC BY 4.0 for prose, MIT for code, set 2026-10-08 for the
 Trillions Per Second repo).*
+
+*Banner line added 2026-11-29; terms unchanged.*

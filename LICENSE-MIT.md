@@ -7,7 +7,7 @@ It does not apply to the character, artwork, text, or story material
 
 MIT License
 
-Copyright (c) 2023–2026 ~C4Chaos
+Copyright (c) 2023–2026 ~C4Chaos (A Centaur Production)
 
 Permission is hereby granted, free of charge, to any person obtaining
 a copy of this software and associated documentation files (the
@@ -32,3 +32,5 @@ SOFTWARE.
 ---
 *Standard MIT text, unmodified. Prepared 2026-10-21 under the
 author's adopted licensing split (see LICENSE.md).*
+
+*Banner line added 2026-11-29; terms unchanged.*
