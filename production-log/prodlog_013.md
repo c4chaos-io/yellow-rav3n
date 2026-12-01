@@ -10,6 +10,8 @@ the snowfield, the look up.
 
 - **The post on X:**
   https://x.com/c4chaos/status/2127819028337246465
+- **On YouTube:**
+  https://youtu.be/7_7wwUT6pDU
 
 - **The post record:**
   [posts/2026-12-01-ep01-the-gaze-opening-scene.md](../posts/2026-12-01-ep01-the-gaze-opening-scene.md)
