@@ -15,8 +15,9 @@ these files will be updated to say so.
 
 1. **Core IP — All Rights Reserved** ([`LICENSE-ARR.md`](LICENSE-ARR.md))
    The Yellow Rav3n character and her likeness, the name YELLOW RAV3N,
-   Akira Ueshiba, the story world and episodes, the Wingspan tattoo
-   design, the Wingspan kamon and the YELLOW RAV3N wordmark, all
+   Akira Ueshiba, the story world and episodes, all music
+   compositions and recordings, the Wingspan tattoo design, the
+   Wingspan kamon and the YELLOW RAV3N wordmark, all
    artwork and story material **except** what the Share Pack expressly
    designates. Default rule: if a file is not designated Share Pack or
    code, it is Core IP.
@@ -76,3 +77,5 @@ about what a fork is and is not:
 *Adopted by the author, 2026-10-21. Not legal advice.*
 
 *Banner line added 2026-11-29; terms unchanged.*
+
+*Music named expressly as Core IP 2026-11-30; terms unchanged.*

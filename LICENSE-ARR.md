@@ -4,9 +4,9 @@ Copyright © 2023–2026 ~C4Chaos (A Centaur Production). All rights reserved.
 
 The Yellow Rav3n character, her likeness and design (including the
 Wingspan tattoo design and the Wingspan kamon emblem), her name and
-in-story identity (Akira Ueshiba), the story world, all episodes,
-and all artwork, video, text, and story material in this repository
-are the original work of ~C4Chaos — **except** material expressly
+in-story identity (Akira Ueshiba), the story world, all episodes, all music
+compositions and recordings, and all artwork, video, text, and story
+material in this repository are the original work of ~C4Chaos — **except** material expressly
 designated in [`SHARE-PACK.md`](SHARE-PACK.md) (CC BY-NC 4.0) or code under
 [`LICENSE-MIT.md`](LICENSE-MIT.md). Everything not so designated is Core IP under this
 license. This file is Layer 1 of the licensing split; [`LICENSE.md`](LICENSE.md)
@@ -41,3 +41,5 @@ core is a deliberate exception to the author's house default
 Trillions Per Second repo).*
 
 *Banner line added 2026-11-29; terms unchanged.*
+
+*Music named expressly as Core IP 2026-11-30; terms unchanged.*
