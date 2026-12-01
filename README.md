@@ -20,6 +20,14 @@ and the master index to her episodes on YouTube and Twitter/X.
 
 ## Latest
 
+- 2026-12-01 — **YELLOW RAV3N: EP01 // THE GAZE
+  (OPENING SCENE).**: the first scene of Season 1
+  ships, a 2:07 sneak peek into her world, quote-posting
+  the Evolution montage. Read it in
+  [posts/2026-12-01-ep01-the-gaze-opening-scene.md](posts/2026-12-01-ep01-the-gaze-opening-scene.md).
+  The making of: [Production Log 013](production-log/prodlog_013.md);
+  the reflection: [Director's Note 011](directors-notes/dirnote_011.md).
+  The post: https://x.com/c4chaos/status/2127819028337246465
 - 2026-11-20 — **YELLOW RAV3N EVOLUTION: FROM CONCEPT
   TO EMBER.**: the 4:32 evolution montage, cut from
   every era of the character, the Jan 2023 concept

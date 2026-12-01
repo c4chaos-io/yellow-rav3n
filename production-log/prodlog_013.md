@@ -8,11 +8,11 @@ Season 1, posted on X on Dec 1, 2026. A
 sneak peek into her world: the flight in,
 the snowfield, the look up.
 
-- **The post on X:** [URL — filled in at
-  posting]
+- **The post on X:**
+  https://x.com/c4chaos/status/2127819028337246465
 
-- **The post record:** [posts/ entry —
-  filed at posting]
+- **The post record:**
+  [posts/2026-12-01-ep01-the-gaze-opening-scene.md](../posts/2026-12-01-ep01-the-gaze-opening-scene.md)
 
 - **The reflection:** [Director's Note 011 —
   The first thing she does is look

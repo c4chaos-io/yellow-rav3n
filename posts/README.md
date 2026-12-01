@@ -7,6 +7,12 @@ announcements also get a git tag.
 
 ## Entries (newest first)
 
+- [`2026-12-01-ep01-the-gaze-opening-scene.md`](2026-12-01-ep01-the-gaze-opening-scene.md)
+  — **YELLOW RAV3N: EP01 // THE GAZE (OPENING SCENE).**: the
+  first scene of Season 1 ships, a 2:07 sneak peek into her
+  world, quote-posting the Evolution montage, with the
+  Director's Note and the Production Log linked in the
+  comments.
 - [`2026-11-03-the-shoestring-is-not-a-metaphor.md`](2026-11-03-the-shoestring-is-not-a-metaphor.md)
   — **THE SHOESTRING IS NOT A METAPHOR.**: the entire
   production budget tallied in public ($102.92/month
