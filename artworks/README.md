@@ -71,3 +71,10 @@ in finished form.
   her katana sheathed at her waist — the kata's control
   position, threat without a cut. It illustrates the
   record, [THE LITTLE BLADE HOLDS.](../posts/2026-10-30-the-little-blade-holds.md).
+- `yr-the-gaze-still.jpg` — a frame from EP01 // THE
+  GAZE (opening scene) (2026-12-01): Yellow Rav3n
+  from directly above, her face against the snow,
+  black eyes locked up into the camera, the sakura
+  ink on her cheeks — the gaze the scene is named
+  for. It illustrates the launch record,
+  [YELLOW RAV3N: EP01 // THE GAZE (OPENING SCENE).](../posts/2026-12-01-ep01-the-gaze-opening-scene.md).
