@@ -30,8 +30,6 @@ soundtrack is "Torii Gate!".
   https://x.com/c4chaos/status/2127819028337246465
 - **On YouTube:**
   https://youtu.be/7_7wwUT6pDU
-- **On Facebook:** cross-posted the same
-  day (link not posted here).
 - **Soundtrack:** "Torii Gate!" by ~C4Chaos,
   made with Suno:
   https://suno.com/s/RFUgesnmmNYlhb1Y
