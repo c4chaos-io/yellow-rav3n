@@ -70,3 +70,9 @@ canon-in-progress.
   chosen constraint that produced the method, and
   why the face and world locks matter more than
   any single clip.
+- [`dirnote_011.md`](dirnote_011.md) — **The first
+  thing she does is look up** (2026-12-01). The
+  opening scene of Season 1 ships: why the first
+  scene is a door and not the house, the gaze as
+  the smallest unit of a relationship, and slow
+  reveal as the order of operations, published.

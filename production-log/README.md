@@ -14,6 +14,13 @@ are never duplicated across the two logs.
 
 ## Entries
 
+- [`prodlog_013.md`](prodlog_013.md) — **The opening
+  scene** (2026-12-01). EP01 // THE GAZE (opening
+  scene) ships: the 15 panel board as contract,
+  the glare ruling on the crossing, the scale law,
+  the sakura ink pass, and "Torii Gate!" as the
+  scene's soundtrack.
+
 - [`prodlog_012.md`](prodlog_012.md) — **The Evolution
   montage** (2026-11-20). The 4:32 retrospective cut
   from every era of the character, genesis to the
