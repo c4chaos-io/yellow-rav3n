@@ -1,5 +1,12 @@
 # YELLOW RAV3N: EP01 // THE GAZE (OPENING SCENE).
 
+![The Gaze still: Yellow Rav3n looks up into the camera from the snow, the sakura ink on her cheeks](../artworks/yr-the-gaze-still.jpg)
+
+*The still for this post: the gaze itself,
+shot from directly above. Her face against
+the snow, black eyes locked up into the
+camera. She was seen before she was known.*
+
 *2026-12-01 — the opening scene of Season 1.*
 
 The first scene of the series ships: a 2:07
@@ -21,6 +28,8 @@ soundtrack is "Torii Gate!".
 
 - **The post on X:**
   https://x.com/c4chaos/status/2127819028337246465
+- **On YouTube:**
+  https://youtu.be/7_7wwUT6pDU
 - **Soundtrack:** "Torii Gate!" by ~C4Chaos,
   made with Suno:
   https://suno.com/s/RFUgesnmmNYlhb1Y
