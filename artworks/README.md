@@ -78,3 +78,10 @@ in finished form.
   ink on her cheeks — the gaze the scene is named
   for. It illustrates the launch record,
   [YELLOW RAV3N: EP01 // THE GAZE (OPENING SCENE).](../posts/2026-12-01-ep01-the-gaze-opening-scene.md).
+- `ep01-the-gaze-storyboard-v1.jpg` — the storyboard
+  of EP01 // THE GAZE (opening scene), public cut
+  (2026-12-01): all 15 panels of the board the
+  scene was shot from, every panel a frame the
+  shipped scene passes through. It illustrates
+  [Production Log 013 — The opening
+  scene](../production-log/prodlog_013.md).

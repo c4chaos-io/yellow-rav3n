@@ -33,6 +33,12 @@ scene, one board per scene. The board is
 the contract. Nothing was generated that
 is not on it.
 
+![EP01 storyboard: the opening scene board, public cut](../artworks/ep01-the-gaze-storyboard-v1.jpg)
+
+*The board of the opening scene (public
+cut): the 15 panels the scene was shot
+from, published with the scene.*
+
 The flight's anchor is the director's own
 flythrough cut (Oct 30, 2026). Panels 1 to
 9 of the board were re-extracted from that
