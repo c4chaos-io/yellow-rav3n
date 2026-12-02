@@ -112,16 +112,6 @@ the director makes it.]
 https://suno.com/s/RFUgesnmmNYlhb1Y
 
 
-**Sequence**
-
-
-EP01 heads the launch chain. TRK02 (Tokyo
-Edge) follows, gated on this scene
-verifying live, and the official MYU
-launch follows that. Day 7 judging for
-this post lands Tue Dec 8, 2026.
-
-
 — ~C4Chaos / Fluffy (*A Centaur Production*)
 
 ---
