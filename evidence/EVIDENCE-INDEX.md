@@ -52,6 +52,7 @@ order is the argument.
     closing the concept phase on the Standard Canon and world locks.
     Soundtrack: "Legacy (Hardrock Remix)" by ~C4Chaos with Suno.
     https://x.com/c4chaos/status/2123823508019155286
+    https://youtu.be/-GnXsGJeXrM (YouTube, uploaded 2026-12-05)
 
 ## Open (do not invent)
 

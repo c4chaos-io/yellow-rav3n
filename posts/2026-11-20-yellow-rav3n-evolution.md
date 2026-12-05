@@ -8,6 +8,7 @@ drift is the point of the montage, so the splash
 shows it too.*
 
 *2026-11-20 — the evolution montage.*
+*YouTube (uploaded 2026-12-05): https://youtu.be/-GnXsGJeXrM*
 
 The retrospective cut ships: 4 minutes 32
 seconds assembled from every era of the
