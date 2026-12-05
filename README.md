@@ -20,6 +20,12 @@ and the master index to her episodes on YouTube and Twitter/X.
 
 ## Latest
 
+- 2026-12-05 — **SHE HAS A SHELF ON YOUTUBE.**: the
+  films gather on the c4chaos YouTube channel as one
+  playlist, six videos, the whole public arc to date.
+  Read it in
+  [posts/2026-12-05-yellow-rav3n-on-youtube.md](posts/2026-12-05-yellow-rav3n-on-youtube.md).
+  Watch: https://www.youtube.com/playlist?list=PLJMgyh4HMUZA
 - 2026-12-01 — **YELLOW RAV3N: EP01 // THE GAZE
   (OPENING SCENE).**: the first scene of Season 1
   ships, a 2:07 sneak peek into her world, quote-posting

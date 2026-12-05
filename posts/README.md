@@ -7,12 +7,22 @@ announcements also get a git tag.
 
 ## Entries (newest first)
 
+- [`2026-12-05-yellow-rav3n-on-youtube.md`](2026-12-05-yellow-rav3n-on-youtube.md)
+  — **SHE HAS A SHELF ON YOUTUBE.**: the films gather
+  on the c4chaos YouTube channel as one playlist, six
+  videos, the whole public arc to date, with the
+  Evolution montage uploaded today completing the shelf.
 - [`2026-12-01-ep01-the-gaze-opening-scene.md`](2026-12-01-ep01-the-gaze-opening-scene.md)
   — **YELLOW RAV3N: EP01 // THE GAZE (OPENING SCENE).**: the
   first scene of Season 1 ships, a 2:07 sneak peek into her
   world, quote-posting the Evolution montage, with the
   Director's Note and the Production Log linked in the
   comments.
+- [`2026-11-20-yellow-rav3n-evolution.md`](2026-11-20-yellow-rav3n-evolution.md)
+  — **YELLOW RAV3N EVOLUTION: FROM CONCEPT TO EMBER.**:
+  the retrospective montage, 4:32 assembled from every
+  era of the character, closing the concept phase on
+  the Standard Canon and world locks.
 - [`2026-11-03-the-shoestring-is-not-a-metaphor.md`](2026-11-03-the-shoestring-is-not-a-metaphor.md)
   — **THE SHOESTRING IS NOT A METAPHOR.**: the entire
   production budget tallied in public ($102.92/month
