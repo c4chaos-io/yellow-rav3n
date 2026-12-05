@@ -29,6 +29,8 @@ record filed here. The playlist is simply where the
 films sit together, in order, for anyone who wants to
 watch the arc in one sitting.
 
+- **The announcement on X:**
+  https://x.com/c4chaos/status/2129309995712020932
 - **Watch:** [Yellow Rav3n ⚔️🐦⬛🔥 — the playlist](https://www.youtube.com/playlist?list=PLJMgyh4HMUZA)
 - **The channel:** [c4chaos on YouTube](https://www.youtube.com/@c4chaos)
 - **Every episode and video, documented:** [EPISODES.md](../episodes/EPISODES.md)
