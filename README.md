@@ -20,6 +20,15 @@ and the master index to her episodes on YouTube and Twitter/X.
 
 ## Latest
 
+- 2026-12-16 — **Production Note 014:** "She finally
+  fights like a master": a 10 second Muse Video 2
+  sword fight test, posted as a test and not a
+  launch. Eight takes: the heavily directed ones all
+  telegraphed, the win found by directing less, and
+  the rolling seven day generation limit met
+  mid-test. Read it in
+  [Production Log 014](production-log/prodlog_014.md).
+  The post: https://x.com/c4chaos/status/2133376344302170463
 - 2026-12-05 — **SHE HAS A SHELF ON YOUTUBE.**: the
   films gather on the c4chaos YouTube channel as one
   playlist, six videos, the whole public arc to date.
@@ -151,6 +160,42 @@ and the master index to her episodes on YouTube and Twitter/X.
 >
 > **Trademarks:** YELLOW RAV3N™, the Wingspan kamon, and the YELLOW
 > RAV3N wordmark are trademarks of ~C4Chaos.
+
+## Production Notes
+
+The making-of log: what was made, in what order, with
+what tools, at published depth. Newest first; the full
+log lives in [production-log/](production-log/README.md).
+
+- [Production Log 014](production-log/prodlog_014.md) —
+  **She finally fights like a master** (2026-12-16).
+  The Muse Video 2 sword fight test: eight takes, the
+  win found by directing less, the generation limit
+  met mid-test.
+- [Production Log 013](production-log/prodlog_013.md) —
+  **The opening scene** (2026-12-01). EP01 // THE GAZE
+  (opening scene) ships.
+- [Production Log 012](production-log/prodlog_012.md) —
+  **The Evolution montage** (2026-11-20). The 4:32
+  retrospective cut, genesis to the locks.
+
+## Director's Notes
+
+The director's own reflective log: decisions, lessons,
+discoveries. Newest first; the full log lives in
+[directors-notes/](directors-notes/README.md).
+
+- [Director's Note 011](directors-notes/dirnote_011.md) —
+  **The first thing she does is look up** (2026-12-01).
+  Why the first scene is a door and not the house.
+- [Director's Note 010](directors-notes/dirnote_010.md) —
+  **Why she gets an evolution montage** (2026-11-20).
+  The montage as a longitudinal record of the medium
+  itself.
+- [Director's Note 009](directors-notes/dirnote_009.md) —
+  **The streaming services died for the tokens**
+  (2026-11-01). The shoestring budget, stated as a
+  trade.
 
 ## Dedication
 
