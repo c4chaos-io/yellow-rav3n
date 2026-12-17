@@ -14,6 +14,13 @@ are never duplicated across the two logs.
 
 ## Entries
 
+- [`prodlog_015.md`](prodlog_015.md) — **Muse Image 2
+  passed the Rav3n test** (2026-12-16). The launch
+  day identity test on the new image model: stills
+  built in rain, snow and a daylight dojo, every
+  one from her character reference, and she stayed
+  herself in every frame.
+
 - [`prodlog_014.md`](prodlog_014.md) — **She finally
   fights like a master** (2026-12-16). A 10 second
   Muse Video 2 sword fight test, posted as a test

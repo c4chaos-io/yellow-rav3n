@@ -20,6 +20,14 @@ and the master index to her episodes on YouTube and Twitter/X.
 
 ## Latest
 
+- 2026-12-16 — **Production Note 015:** "Muse Image 2
+  passed the Rav3n test": the launch day identity
+  test on the new image model. Stills built in rain,
+  snow and a daylight dojo, every one from her
+  character reference, and she stayed herself in
+  every frame. Read it in
+  [Production Log 015](production-log/prodlog_015.md).
+
 - 2026-12-16 — **Production Note 014:** "She finally
   fights like a master": a 10 second Muse Video 2
   sword fight test, posted as a test and not a
