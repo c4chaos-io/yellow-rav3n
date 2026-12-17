@@ -14,6 +14,14 @@ are never duplicated across the two logs.
 
 ## Entries
 
+- [`prodlog_014.md`](prodlog_014.md) — **She finally
+  fights like a master** (2026-12-16). A 10 second
+  Muse Video 2 sword fight test, posted as a test
+  and not a launch: eight takes, the heavily
+  directed ones all telegraphed, the win found by
+  directing less, and the rolling seven day
+  generation limit met mid-test.
+
 - [`prodlog_013.md`](prodlog_013.md) — **The opening
   scene** (2026-12-01). EP01 // THE GAZE (opening
   scene) ships: the 15 panel board as contract,
