@@ -11,6 +11,8 @@ full rules are in GROUND-RULES.md.
 ```
 yellow-rav3n/
   README.md          <- calling card: evidence chain on top, genesis at the root
+  GALLERY.md         <- frames from the films themselves: every released
+                        still, captioned, linked to its post or log entry
   GROUND-RULES.md    <- what this repo is, what goes in, what never does
                         (ratified at creation 2026-10-21; v1.4 adds the
                         Director's Notes as the second public log)

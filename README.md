@@ -160,6 +160,17 @@ and the master index to her episodes on YouTube and Twitter/X.
 > **Trademarks:** YELLOW RAV3N™, the Wingspan kamon, and the YELLOW
 > RAV3N wordmark are trademarks of ~C4Chaos.
 
+## Gallery
+
+[Gallery](GALLERY.md) — frames from the films
+themselves: the teasers, the opening scene, and
+the tests, pulled from the finished cuts.
+
+![The Gaze still: Yellow Rav3n looks up into the camera from the snow, the sakura ink on her cheeks](artworks/yr-the-gaze-still.jpg)
+
+*EP01's gaze: her face against the snow, black
+eyes locked up into the camera.*
+
 ## Production Notes
 
 The making-of log: what was made, in what order, with
@@ -248,6 +259,7 @@ are in [GROUND-RULES.md](GROUND-RULES.md).
   companion log (decisions, lessons, discoveries), published selectively at published depth
 - [documents/](documents/README.md) — public documents, PDFs, and slides (sanitized only)
 - [artworks/](artworks/README.md) — finished public artworks: key art, posters, covers
+- [GALLERY.md](GALLERY.md) — frames from the films themselves, on one page: every released still, captioned, and linked to the post or log entry that carries it
 - [artifacts/](artifacts/README.md) — the catalogue of her weapons, attire, and gear:
   one entry per object, shown in released work (show, don't spec)
 - [characters/](characters/README.md) — the cast of her universe, one entry per character
