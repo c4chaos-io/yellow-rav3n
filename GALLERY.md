@@ -53,6 +53,60 @@ her.
 the third still of the set.
 [Production Log 015.](production-log/prodlog_015.md)*
 
+## The level-up — the SC2 test run
+
+[![Rain ECU: her pissed look, water streaking her face, the torii blurred behind her](artworks/sc2-rain-ecu-pissed-look.jpg)](posts/2026-12-21-the-level-up.md)
+
+*Her pissed look: brows knit, the glare held,
+rain streaking her face, the torii blurred
+behind her. Named as canon the night it was
+made.
+[The level-up post.](posts/2026-12-21-the-level-up.md)*
+
+[![Rain courtyard wide hero: one hand on the katana, water spraying off the blade, the torii behind her](artworks/sc2-rain-torii-wide-hero.jpg)](posts/2026-12-21-the-level-up.md)
+
+*The rain courtyard, wide: one hand on the
+katana, the other free, water spraying off
+the blade and her fingertips.
+[The level-up post.](posts/2026-12-21-the-level-up.md)*
+
+[![Snow hero lunge: blade swept high, snow flying off the edge](artworks/sc2-snow-hero-lunge.jpg)](posts/2026-12-21-the-level-up.md)
+
+*Snow kata, hero form: the deep lunge, blade
+swept high, snow flying off the edge.
+[The level-up post.](posts/2026-12-21-the-level-up.md)*
+
+[![Snow kata on the shrine steps](artworks/sc2-snow-kata.jpg)](production-log/prodlog_016.md)
+
+*Snow kata on the shrine steps: the five-word
+prompt, answered.
+[Production Log 016.](production-log/prodlog_016.md)*
+
+[![Rain torii portrait: the blade at rest, the gaze up](artworks/sc2-rain-torii-portrait.jpg)](production-log/prodlog_016.md)
+
+*Rain torii, portrait: the blade at rest by
+her side, the gaze up.
+[Production Log 016.](production-log/prodlog_016.md)*
+
+[![Rain torii: the two-handed hold across her body](artworks/sc2-rain-torii-chudan.jpg)](production-log/prodlog_016.md)
+
+*Rain torii, the two-handed hold: both hands
+on the handle, verified.
+[Production Log 016.](production-log/prodlog_016.md)*
+
+[![Iaido in the snow: both hands on the handle, read clearly](artworks/sc2-snow-iaido.jpg)](production-log/prodlog_016.md)
+
+*Iaido in the snow: the centred form carries
+the two-handed grip, and it reads.
+[Production Log 016.](production-log/prodlog_016.md)*
+
+[![Meditation in the snow under a cherry blossom tree](artworks/sc2-snow-meditation.jpg)](directors-notes/dirnote_012.md)
+
+*The quiet register: meditation in the snow
+under a cherry blossom tree, her katana
+resting beside her.
+[Director's Note 012.](directors-notes/dirnote_012.md)*
+
 ## Evolution — from concept to EMBER
 
 [![Evolution splash: Yellow Rav3n as the early tools imagined her, the Wingspan across her back in the center panel](artworks/evolution-splash-v1.jpg)](posts/2026-11-20-yellow-rav3n-evolution.md)

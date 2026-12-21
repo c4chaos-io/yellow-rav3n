@@ -20,141 +20,121 @@ and the master index to her episodes on YouTube and Twitter/X.
 
 ## Latest
 
-- 2026-12-21 — **YELLOW RAV3N: THE LEVEL-UP.**:
+- 2026-12-21 — **[YELLOW RAV3N: THE LEVEL-UP.](posts/2026-12-21-the-level-up.md)**:
   her canon reference set, rebuilt in full on
   Muse Image 2 and adopted as the standard
-  everything starts from. Read it in
-  [posts/2026-12-21-the-level-up.md](posts/2026-12-21-the-level-up.md).
+  everything starts from.
   The making of: [Production Log 016](production-log/prodlog_016.md);
   the reflection: [Director's Note 012](directors-notes/dirnote_012.md).
 
-- 2026-12-16 — **Production Note 015:** "Muse Image 2
-  passed the Rav3n test": the launch day identity
+- 2026-12-16 — **[Production Note 015: "Muse Image 2
+  passed the Rav3n test"](production-log/prodlog_015.md)**: the launch day identity
   test on the new image model. Stills built in rain,
   snow and a daylight dojo, every one from her
   character reference, and she stayed herself in
-  every frame. Read it in
-  [Production Log 015](production-log/prodlog_015.md).
+  every frame.
 
-- 2026-12-16 — **Production Note 014:** "She finally
-  fights like a master": a 10 second Muse Video 2
+- 2026-12-16 — **[Production Note 014: "She finally
+  fights like a master"](production-log/prodlog_014.md)**: a 10 second Muse Video 2
   sword fight test, posted as a test and not a
   launch. Eight takes: the heavily directed ones all
   telegraphed, the win found by directing less, and
   the rolling seven day generation limit met
-  mid-test. Read it in
-  [Production Log 014](production-log/prodlog_014.md).
+  mid-test.
 
-- 2026-12-05 — **SHE HAS A SHELF ON YOUTUBE.**: the
+- 2026-12-05 — **[SHE HAS A SHELF ON YOUTUBE.](posts/2026-12-05-yellow-rav3n-on-youtube.md)**: the
   films gather on the c4chaos YouTube channel as one
   playlist, six videos, the whole public arc to date.
-  Read it in
-  [posts/2026-12-05-yellow-rav3n-on-youtube.md](posts/2026-12-05-yellow-rav3n-on-youtube.md).
 
-- 2026-12-01 — **YELLOW RAV3N: EP01 // THE GAZE
-  (OPENING SCENE).**: the first scene of Season 1
+- 2026-12-01 — **[YELLOW RAV3N: EP01 // THE GAZE
+  (OPENING SCENE).](posts/2026-12-01-ep01-the-gaze-opening-scene.md)**: the first scene of Season 1
   ships, a 2:07 sneak peek into her world, quote-posting
-  the Evolution montage. Read it in
-  [posts/2026-12-01-ep01-the-gaze-opening-scene.md](posts/2026-12-01-ep01-the-gaze-opening-scene.md).
+  the Evolution montage.
   The making of: [Production Log 013](production-log/prodlog_013.md);
   the reflection: [Director's Note 011](directors-notes/dirnote_011.md).
 
-- 2026-11-20 — **YELLOW RAV3N EVOLUTION: FROM CONCEPT
-  TO EMBER.**: the 4:32 evolution montage, cut from
+- 2026-11-20 — **[YELLOW RAV3N EVOLUTION: FROM CONCEPT
+  TO EMBER.](posts/2026-11-20-yellow-rav3n-evolution.md)**: the 4:32 evolution montage, cut from
   every era of the character, the Jan 2023 concept
   post to the Standard Canon and world locks, with
-  EMBER stitched at the end. Read it in
-  [posts/2026-11-20-yellow-rav3n-evolution.md](posts/2026-11-20-yellow-rav3n-evolution.md).
+  EMBER stitched at the end.
   The making of: [Production Log 012](production-log/prodlog_012.md);
   the reflection: [Director's Note 010](directors-notes/dirnote_010.md).
 
-- 2026-11-03 — **THE SHOESTRING IS NOT A METAPHOR.**:
+- 2026-11-03 — **[THE SHOESTRING IS NOT A METAPHOR.](posts/2026-11-03-the-shoestring-is-not-a-metaphor.md)**:
   the production budget, published — the whole fixed
   tally ($102.92 a month, everyday AI use included),
   the four shipped pieces priced against it, and the
-  artisan why, chart attached. Read it in
-  [posts/2026-11-03-the-shoestring-is-not-a-metaphor.md](posts/2026-11-03-the-shoestring-is-not-a-metaphor.md).
+  artisan why, chart attached.
 
-- 2026-11-01 — **Director's Note 009:** "The streaming
-  services died for the tokens" — HBO and Hulu cancelled
+- 2026-11-01 — **[Director's Note 009: "The streaming
+  services died for the tokens"](directors-notes/dirnote_009.md)** — HBO and Hulu cancelled
   to free the shoestring budget for AI tokens bought as
   needed, and a point for Grok's top up: when the weekly
   limit runs out mid-work, usage can be bought forward
-  instead of waiting for the reset. Read it in
-  [directors-notes/dirnote_009.md](directors-notes/dirnote_009.md).
-- 2026-11-01 — **Director's Note 008:** "The poster that
-  joined the rant" — the public cut of the morning the
+  instead of waiting for the reset.
+- 2026-11-01 — **[Director's Note 008: "The poster that
+  joined the rant"](directors-notes/dirnote_008.md)** — the public cut of the morning the
   director ranted at Muse's creator about generation
   that will not follow instructions, and shipped the
-  flawed poster anyway as Exhibit A. Read it in
-  [directors-notes/dirnote_008.md](directors-notes/dirnote_008.md).
+  flawed poster anyway as Exhibit A.
 
-- 2026-10-30 — **Kaiken kata proof of concept:**
-  "THE LITTLE BLADE HOLDS." — 89 seconds of Yellow
+- 2026-10-30 — **[Kaiken kata proof of concept:
+  "THE LITTLE BLADE HOLDS."](posts/2026-10-30-the-little-blade-holds.md)** — 89 seconds of Yellow
   Rav3n's kaiken kata, a proof of concept in three
   layers: her dagger art, the Centaur methodology, and
   the SNAIL protocol. Clips generated by Kagemusha,
-  the Grok bot production assistant, announced in
-  [posts](posts/2026-10-30-the-little-blade-holds.md).
-- 2026-10-28 — **Official repo announcement:**
-  "HER CALLING CARD COMES WITH RECEIPTS." — the repo
+  the Grok bot production assistant.
+- 2026-10-28 — **[Official repo announcement:
+  "HER CALLING CARD COMES WITH RECEIPTS."](posts/2026-10-28-her-calling-card-comes-with-receipts.md)** — the repo
   announces itself: her official site, calling card,
   and dated record, with the Production Logs and the
-  Director's Notes in the spotlight, announced in
-  [posts](posts/2026-10-28-her-calling-card-comes-with-receipts.md).
-- 2026-10-27 — **Original soundtrack album announced:**
-  "HER WORLD NOW HAS A SCORE." — the eleven-track
+  Director's Notes in the spotlight.
+- 2026-10-27 — **[Original soundtrack album announced:
+  "HER WORLD NOW HAS A SCORE."](posts/2026-10-27-her-world-now-has-a-score.md)** — the eleven-track
   *Yellow Rav3n Soundtrack* gets its public announcement,
-  with the BLACKFIRE Torii Gate art, announced in
-  [posts](posts/2026-10-27-her-world-now-has-a-score.md).
+  with the BLACKFIRE Torii Gate art.
 
-- 2026-10-26 — **New splash cover:** v6 heads this
+- 2026-10-26 — **[New splash cover](production-log/prodlog_006.md)**: v6 heads this
   README — a regenerated plate: Yellow Rav3n in the rain
   before red torii gates, the Wingspan Kamon crest under
   the title, and the byline in its current form,
-  ~C4Chaos / Fluffy (A Centaur Production). Logged in
-  [production-log/prodlog_006.md](production-log/prodlog_006.md).
-- 2026-10-26 — **THE WAIL launch:** "THE WAIL." — the second
+  ~C4Chaos / Fluffy (A Centaur Production).
+- 2026-10-26 — **[THE WAIL launch](posts/2026-10-26-the-wail.md)**: "THE WAIL." — the second
   official teaser (1:12), the backstory teaser: EMBER
-  introduced her, this one goes back to the beginning,
-  announced in [posts](posts/2026-10-26-the-wail.md).
+  introduced her, this one goes back to the beginning.
 - 2026-10-26 — **Director's Notes:** two entries publish
   with THE WAIL: [A song, a line, a teaser](directors-notes/dirnote_002.md)
   and [Minor tweaks: edit first, regenerate never](directors-notes/dirnote_003.md).
-- 2026-10-26 — **Borrowed soundtrack page:** every borrowed
+- 2026-10-26 — **[Borrowed soundtrack page](BORROWED-SOUNDTRACK.md)**: every borrowed
   track from the proof-of-concept shorts, teasers, and music
   video experiments, each credited to its performer, writers,
-  and producer: [BORROWED-SOUNDTRACK.md](BORROWED-SOUNDTRACK.md).
-- 2026-10-26 — **Original soundtrack album:** "Yellow Rav3n
+  and producer.
+- 2026-10-26 — **[Original soundtrack album](SOUNDTRACK.md)**: "Yellow Rav3n
   Soundtrack" — eleven original tracks composed with Suno, every
-  one of them grown from the main title theme. New page:
-  [SOUNDTRACK.md](SOUNDTRACK.md).
+  one of them grown from the main title theme.
 
-- 2026-10-23 — **A Centaur Production:** the production
+- 2026-10-23 — **[A Centaur Production](CENTAUR.md)**: the production
   is renamed — YR Production is now A Centaur Production,
-  everywhere in this repo. New page: [CENTAUR.md](CENTAUR.md) —
-  what a Centaur is and how this outfit works, headed by the
-  Centaur Beer Buddies poster, its first public outing.
-- 2026-10-25 — **Director's Notes open:** a second public log joins
+  everywhere in this repo. What a Centaur is and how
+  this outfit works, headed by the Centaur Beer
+  Buddies poster, its first public outing.
+- 2026-10-25 — **[Director's Notes open](directors-notes/dirnote_001.md)**: a second public log joins
   the Production Log — the director's own reflective notes
-  (decisions, lessons, discoveries), published selectively. First
-  entry: [Two logs: the ship's and the captain's](directors-notes/dirnote_001.md).
-- 2026-10-23 — **Main Title launch:** "HER NAME NOW HAS A THEME." —
+  (decisions, lessons, discoveries), published selectively.
+- 2026-10-23 — **[Main Title launch: "HER NAME NOW HAS A THEME."](posts/2026-10-23-her-name-now-has-a-theme.md)** —
   the official opening credits teaser (1:03), presenting the
   series' original main title theme, "Legacy (Yellow Rav3n Main
-  Title)", announced in
-  [posts](posts/2026-10-23-her-name-now-has-a-theme.md).
-- 2026-10-22 — **Lookbook mood board:** a one-page public sample
+  Title)".
+- 2026-10-22 — **[Lookbook mood board](posts/2026-10-22-lookbook-mood-board.md)**: a one-page public sample
   from Lookbook Vol. 01 lands in [`samples/`](samples/README.md) —
-  [the board](samples/lookbook-mood-board-public-v4.png), announced
-  in [posts](posts/2026-10-22-lookbook-mood-board.md).
+  [the board](samples/lookbook-mood-board-public-v4.png).
 - 2026-10-21 — **Repo announced:** this repository was announced in a
   reply to the launch post, opened to celebrate her first official
   teaser.
 
-- 2026-10-21 — **EMBER launch:** "MEET YELLOW RAV3N." — the official
-  series introduction, announced in
-  [posts](posts/2026-10-21-meet-yellow-rav3n.md).
+- 2026-10-21 — **[EMBER launch: "MEET YELLOW RAV3N."](posts/2026-10-21-meet-yellow-rav3n.md)** — the official
+  series introduction.
   (New announcements and posts are linked here, newest first.)
 
 > **License:** a three-layer split, mapped in [LICENSE.md](LICENSE.md). Core IP
