@@ -14,6 +14,15 @@ are never duplicated across the two logs.
 
 ## Entries
 
+- [`prodlog_016.md`](prodlog_016.md) — **The reference
+  set, rebuilt** (2026-12-21). The full canon
+  reference set regenerated on Muse Image 2,
+  from the one anchor face: face card, hair and
+  ink plates, the three character sheets and
+  the pack cover, the older references retired
+  to the archive, and a same-evening test run
+  as the proof.
+
 - [`prodlog_015.md`](prodlog_015.md) — **Muse Image 2
   passed the Rav3n test** (2026-12-16). The launch
   day identity test on the new image model: stills

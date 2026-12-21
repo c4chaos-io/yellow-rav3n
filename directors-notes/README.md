@@ -76,3 +76,10 @@ canon-in-progress.
   scene is a door and not the house, the gaze as
   the smallest unit of a relationship, and slow
   reveal as the order of operations, published.
+- [`dirnote_012.md`](dirnote_012.md) — **The level-up**
+  (2026-12-21). The foundation rebuilt because
+  the tools leveled up: a character whose face
+  drifts is a rumor, the two months of craft
+  that compounded into the house method, and
+  the five-word prompt that now returns her,
+  finished, first try.

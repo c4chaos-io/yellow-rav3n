@@ -20,6 +20,14 @@ and the master index to her episodes on YouTube and Twitter/X.
 
 ## Latest
 
+- 2026-12-21 — **YELLOW RAV3N: THE LEVEL-UP.**:
+  her canon reference set, rebuilt in full on
+  Muse Image 2 and adopted as the standard
+  everything starts from. Read it in
+  [posts/2026-12-21-the-level-up.md](posts/2026-12-21-the-level-up.md).
+  The making of: [Production Log 016](production-log/prodlog_016.md);
+  the reflection: [Director's Note 012](directors-notes/dirnote_012.md).
+
 - 2026-12-16 — **Production Note 015:** "Muse Image 2
   passed the Rav3n test": the launch day identity
   test on the new image model. Stills built in rain,
@@ -177,17 +185,24 @@ The making-of log: what was made, in what order, with
 what tools, at published depth. Newest first; the full
 log lives in [production-log/](production-log/README.md).
 
+- [Production Log 016](production-log/prodlog_016.md) —
+  **The reference set, rebuilt** (2026-12-21).
+  The full canon reference set regenerated on
+  Muse Image 2 and adopted as standard: face
+  card, plates, sheets, pack cover, and the
+  test run that proved it.
+- [Production Log 015](production-log/prodlog_015.md) —
+  **Muse Image 2 passed the Rav3n test**
+  (2026-12-16). The launch day identity test
+  on the new image model: stills built in rain,
+  snow and a daylight dojo, every one from her
+  character reference, and she stayed herself
+  in every frame.
 - [Production Log 014](production-log/prodlog_014.md) —
   **She finally fights like a master** (2026-12-16).
   The Muse Video 2 sword fight test: eight takes, the
   win found by directing less, the generation limit
   met mid-test.
-- [Production Log 013](production-log/prodlog_013.md) —
-  **The opening scene** (2026-12-01). EP01 // THE GAZE
-  (opening scene) ships.
-- [Production Log 012](production-log/prodlog_012.md) —
-  **The Evolution montage** (2026-11-20). The 4:32
-  retrospective cut, genesis to the locks.
 
 ## Director's Notes
 
@@ -195,6 +210,11 @@ The director's own reflective log: decisions, lessons,
 discoveries. Newest first; the full log lives in
 [directors-notes/](directors-notes/README.md).
 
+- [Director's Note 012](directors-notes/dirnote_012.md) —
+  **The level-up** (2026-12-21). The foundation
+  rebuilt because the tools leveled up: one
+  face in every frame, and five words from
+  the director now returning finished stills.
 - [Director's Note 011](directors-notes/dirnote_011.md) —
   **The first thing she does is look up** (2026-12-01).
   Why the first scene is a door and not the house.
@@ -202,10 +222,6 @@ discoveries. Newest first; the full log lives in
   **Why she gets an evolution montage** (2026-11-20).
   The montage as a longitudinal record of the medium
   itself.
-- [Director's Note 009](directors-notes/dirnote_009.md) —
-  **The streaming services died for the tokens**
-  (2026-11-01). The shoestring budget, stated as a
-  trade.
 
 ## Dedication
 
