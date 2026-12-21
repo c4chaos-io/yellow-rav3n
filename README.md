@@ -154,10 +154,11 @@ and the master index to her episodes on YouTube and Twitter/X.
 themselves: the teasers, the opening scene, and
 the tests, pulled from the finished cuts.
 
-![The Gaze still: Yellow Rav3n looks up into the camera from the snow, the sakura ink on her cheeks](artworks/yr-the-gaze-still.jpg)
+![Yellow Rav3n, rain ECU: her pissed look, water streaking her face, the torii blurred behind her](artworks/sc2-rain-ecu-pissed-look.jpg)
 
-*EP01's gaze: her face against the snow, black
-eyes locked up into the camera.*
+*Her pissed look: brows knit, the glare held,
+rain streaking her face. The SC2 test run's
+cover frame.*
 
 ## Production Notes
 
