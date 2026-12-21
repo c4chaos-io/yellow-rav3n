@@ -53,8 +53,8 @@ on an iPhone. One human, with his agents.
 That is the Centaur way.
 
 
-- **The announcement on X:** [link lands
-  here when the post ships]
+- **The announcement on X:**
+  [YELLOW RAV3N LEVELS UP: ONE FACE, EVERY FRAME.](https://x.com/c4chaos/status/2135057657706971556)
 - **The making of:** [Production Log 016 —
   The reference set, rebuilt](../production-log/prodlog_016.md)
 - **The reflection:** [Director's Note 012 —
