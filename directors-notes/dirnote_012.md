@@ -37,8 +37,8 @@ partner whose skills are trained by the
 work itself.
 
 Here is the payoff, stated plainly. I can
-now say five words, Yellow Rav3n snow kata
-hero pose, and what comes back is her:
+now say five words, "Yellow Rav3n snow kata
+hero pose," and what comes back is her:
 her face, her ink, her kimono, her era,
 snow falling, first try. The detail no
 longer lives in my prompt. It lives in
