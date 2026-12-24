@@ -16,10 +16,10 @@ between them, both blades drawn, nobody has
 committed yet. This is where every lab began.*
 
 
-| Lab | Cost / published pricing | Distance canon | Disarm / ledger | Verdict |
+| Lab | Pricing | Distance canon | Disarm / ledger | Verdict |
 |---|---|---|---|---|
 | Seedance 2.6 | 400+ credits observed; list 37 cr/s at 720p, 370 cr/10s, about $3.52 on Dreamina Basic $15/mo | Held | Sword cloned mid-air | Prettiest, priciest |
-| Seedance 2.5 Flash | Draft tier, lower credits than standard; exact charge not captured | Held | Clean drop | Best value |
+| Seedance 2.5 Flash | List 24 cr/s at 720p, 240 cr/10s, about $2.29 on Dreamina Basic $15/mo | Held | Clean drop | Best value |
 | HappyWan Magic | List about 10 cr/s at 720p, roughly $1.00-$1.90 per 10s depending on plan/pack | Crowded at clash | Clean | Viable |
 | Muse Video 2 | Power $20/mo cheapest paid plan; blind metering, no per-clip meter shown | Held | Clean, no clone | Best picture, bokken sound |
 | Grok Take 1 | Video from Premium $30/mo; API $0.07-$0.14/s at 720p, $0.70-$1.40/10s | Broken at lunge | Diagonal air drop | "So lame" |
