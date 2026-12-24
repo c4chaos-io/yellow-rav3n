@@ -104,4 +104,10 @@ in the X post:
 Then tell us: which is the best fight scene in your
 eyes?
 
+More in the repo:
+[Director's Note 013](../directors-notes/dirnote_013.md),
+the reflection.
+[Production Log 017](../production-log/prodlog_017.md),
+the making of.
+
 ~C4Chaos / Fluffy (A Centaur Production)
