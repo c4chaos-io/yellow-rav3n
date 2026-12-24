@@ -88,16 +88,18 @@ and the master index to her episodes on YouTube and Twitter/X.
 
 [All posts →](posts/README.md)
 
-> **License:** a three-layer split, mapped in [LICENSE.md](LICENSE.md). Core IP
-> (the character, story, and artwork) is All Rights Reserved
-> ([LICENSE-ARR.md](LICENSE-ARR.md)); designated share material rides CC BY-NC 4.0
-> ([SHARE-PACK.md](SHARE-PACK.md)); code is MIT ([LICENSE-MIT.md](LICENSE-MIT.md)). Nothing may be
-> used to train models ([IP-AND-TRAINING-NOTICE.md](IP-AND-TRAINING-NOTICE.md)). This is
-> deliberately NOT the house CC BY 4.0 default used for ~C4Chaos's
-> papers and essays.
->
-> **Trademarks:** YELLOW RAV3N™, the Wingspan kamon, and the YELLOW
-> RAV3N wordmark are trademarks of ~C4Chaos.
+## License
+
+A three-layer split, mapped in [LICENSE.md](LICENSE.md). Core IP
+(the character, story, and artwork) is All Rights Reserved
+([LICENSE-ARR.md](LICENSE-ARR.md)); designated share material rides CC BY-NC 4.0
+([SHARE-PACK.md](SHARE-PACK.md)); code is MIT ([LICENSE-MIT.md](LICENSE-MIT.md)). Nothing may be
+used to train models ([IP-AND-TRAINING-NOTICE.md](IP-AND-TRAINING-NOTICE.md)). This is
+deliberately NOT the house CC BY 4.0 default used for ~C4Chaos's
+papers and essays.
+
+**Trademarks:** YELLOW RAV3N™, the Wingspan kamon, and the YELLOW
+RAV3N wordmark are trademarks of ~C4Chaos.
 
 ## Gallery
 
