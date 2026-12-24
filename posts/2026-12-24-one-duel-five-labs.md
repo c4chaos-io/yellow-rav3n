@@ -110,4 +110,7 @@ the reflection.
 [Production Log 017](../production-log/prodlog_017.md),
 the making of.
 
-~C4Chaos / Fluffy (A Centaur Production)
+— ~C4Chaos / Fluffy (*A Centaur Production*)
+
+---
+← [Posts index](README.md) · [Repo home](../README.md)
