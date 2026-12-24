@@ -76,6 +76,7 @@ canon-in-progress.
   scene is a door and not the house, the gaze as
   the smallest unit of a relationship, and slow
   reveal as the order of operations, published.
+- [`dirnote_013.md`](dirnote_013.md) — **The language travels** (2026-12-24).
 - [`dirnote_012.md`](dirnote_012.md) — **The level-up**
   (2026-12-21). The foundation rebuilt because
   the tools leveled up: a character whose face

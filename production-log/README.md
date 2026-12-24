@@ -14,6 +14,7 @@ are never duplicated across the two logs.
 
 ## Entries
 
+- [`prodlog_017.md`](prodlog_017.md) — **One duel, five labs** (2026-12-24).
 - [`prodlog_016.md`](prodlog_016.md) — **The reference
   set, rebuilt** (2026-12-21). The full canon
   reference set regenerated on Muse Image 2,

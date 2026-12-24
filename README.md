@@ -20,6 +20,13 @@ and the master index to her episodes on YouTube and Twitter/X.
 
 ## Latest
 
+- 2026-12-24 — **[One Duel, Five Labs.](posts/2026-12-24-one-duel-five-labs.md)**:
+  same start frame, same end frame, same prompt,
+  five AI video labs graded on a 10 second classic
+  samurai duel, with published pricing.
+  The making of: [Production Log 017](production-log/prodlog_017.md);
+  the reflection: [Director's Note 013](directors-notes/dirnote_013.md).
+
 - 2026-12-21 — **[YELLOW RAV3N: THE LEVEL-UP.](posts/2026-12-21-the-level-up.md)**:
   her canon reference set, rebuilt in full on
   Muse Image 2 and adopted as the standard
@@ -166,6 +173,10 @@ The making-of log: what was made, in what order, with
 what tools, at published depth. Newest first; the full
 log lives in [production-log/](production-log/README.md).
 
+- [Production Log 017](production-log/prodlog_017.md) —
+  **One duel, five labs** (2026-12-24).
+  Same frames, same prompt, five labs graded
+  on a 10 second classic samurai duel.
 - [Production Log 016](production-log/prodlog_016.md) —
   **The reference set, rebuilt** (2026-12-21).
   The full canon reference set regenerated on
@@ -191,6 +202,10 @@ The director's own reflective log: decisions, lessons,
 discoveries. Newest first; the full log lives in
 [directors-notes/](directors-notes/README.md).
 
+- [Director's Note 013](directors-notes/dirnote_013.md) —
+  **The language travels** (2026-12-24).
+  The prompt is the choreography; adjectives
+  do not fight, timed beats do.
 - [Director's Note 012](directors-notes/dirnote_012.md) —
   **The level-up** (2026-12-21). The foundation
   rebuilt because the tools leveled up: one
