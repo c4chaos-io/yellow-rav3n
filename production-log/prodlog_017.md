@@ -19,7 +19,6 @@ blood-spray test passed earlier the same night
 
 Artifacts: stitched labeled video, 60.4s, six clips;
 one-page comparison table
-[artworks/duel-five-labs-comparison.png](../artworks/duel-five-labs-comparison.png);
 full post in
 [posts/2026-12-24-one-duel-five-labs.md](../posts/2026-12-24-one-duel-five-labs.md).
 

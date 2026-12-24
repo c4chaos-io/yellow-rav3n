@@ -9,7 +9,6 @@ classic samurai duel. Stillness, distance, one decisive
 exchange, mercy. Yellow Rav3n disarms a ronin in a wet
 courtyard and does not kill.
 
-![One duel, five labs comparison table](../artworks/duel-five-labs-comparison.png)
 
 | Lab | Cost / published pricing | Distance canon | Disarm / ledger | Verdict |
 |---|---|---|---|---|
