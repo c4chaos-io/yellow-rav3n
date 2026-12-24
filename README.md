@@ -116,54 +116,37 @@ cover frame.*
 ## Production Notes
 
 The making-of log: what was made, in what order, with
-what tools, at published depth. Newest first; the full
-log lives in [production-log/](production-log/README.md).
+what tools, at published depth. Newest first.
 
-- [Production Log 017](production-log/prodlog_017.md) —
-  **One duel, five labs** (2026-12-24).
-  Same frames, same prompt, five labs graded
-  on a 10 second classic samurai duel.
-- [Production Log 016](production-log/prodlog_016.md) —
-  **The reference set, rebuilt** (2026-12-21).
-  The full canon reference set regenerated on
-  Muse Image 2 and adopted as standard: face
-  card, plates, sheets, pack cover, and the
-  test run that proved it.
-- [Production Log 015](production-log/prodlog_015.md) —
-  **Muse Image 2 passed the Rav3n test**
-  (2026-12-16). The launch day identity test
-  on the new image model: stills built in rain,
-  snow and a daylight dojo, every one from her
-  character reference, and she stayed herself
-  in every frame.
-- [Production Log 014](production-log/prodlog_014.md) —
-  **She finally fights like a master** (2026-12-16).
-  The Muse Video 2 sword fight test: eight takes, the
-  win found by directing less, the generation limit
-  met mid-test.
+- [Production Log 017](production-log/prodlog_017.md) — **One duel, five labs** (2026-12-24). - [`prodlog_016.md`](prodlog_016.md) — **The reference set, rebuilt** (2026-12-21).
+- [Production Log 015](production-log/prodlog_015.md) — **Muse Image 2 passed the Rav3n test** (2026-12-16). The launch day identity test on the new image model: stills built in rain, snow and a daylight dojo, every one from her character reference, and she stayed herself in every frame.
+- [Production Log 014](production-log/prodlog_014.md) — **She finally fights like a master** (2026-12-16). A 10 second Muse Video 2 sword fight test, posted as a test and not a launch: eight takes, the heavily directed ones all telegraphed, the win found by directing less, and the rolling seven day generation limit met…
+- [Production Log 013](production-log/prodlog_013.md) — **The opening scene** (2026-12-01). EP01 // THE GAZE (opening scene) ships: the 15 panel board as contract, the glare ruling on the crossing, the scale law, the sakura ink pass, and "Torii Gate!" as the scene's soundtrack.
+- [Production Log 012](production-log/prodlog_012.md) — **The Evolution montage** (2026-11-20). The 4:32 retrospective cut from every era of the character, genesis to the locks, with EMBER stitched at its end; the Standard Canon and the world lock recorded as the montage's destination, and the full soundtrack…
+- [Production Log 011](production-log/prodlog_011.md) — **The shoestring, priced** (2026-11-02). The entire fixed budget tallied in the open ($102.92/month all-in, everyday AI use included), set against the four shipped pieces and the field's published costs, with the three reasons the number is this low: no API…
+- [Production Log 010](production-log/prodlog_010.md) — **Streaming out, tokens in** (2026-11-01). The production budget is reassigned: HBO and Hulu cancelled, the money moved to AI tokens bought as needed, and Grok's top-up credits logged as the mechanism that lets an exhausted weekly limit buy its way forward…
+- [Production Log 009](production-log/prodlog_009.md) — **The little blade** (2026-10-30). The kaiken kata proof of concept ships: Kagemusha's clips, the director's CapCut cut, the usage receipt, and a two-night marination before the post.
+- [Production Log 008](production-log/prodlog_008.md) — **The repo announcement** (2026-10-28). "HER CALLING CARD COMES WITH RECEIPTS.": the repo announces itself as her official site, with the Production Logs and the Director's Notes in the spotlight.
+- [Production Log 007](production-log/prodlog_007.md) — **Yellow Rav3n Soundtrack: the album** (2026-10-27). Eleven original tracks grown from the main title motif in one continuous run; five evocations credited in the open; the track caught missing an hour before the page shipped; the BLACKFIRE concept art rebuilt end to…
+
+[All production logs →](production-log/README.md)
 
 ## Director's Notes
 
 The director's own reflective log: decisions, lessons,
-discoveries. Newest first; the full log lives in
-[directors-notes/](directors-notes/README.md).
+discoveries. Newest first.
 
-- [Director's Note 013](directors-notes/dirnote_013.md) —
-  **The language travels** (2026-12-24).
-  The prompt is the choreography; adjectives
-  do not fight, timed beats do.
-- [Director's Note 012](directors-notes/dirnote_012.md) —
-  **The level-up** (2026-12-21). The foundation
-  rebuilt because the tools leveled up: one
-  face in every frame, and five words from
-  the director now returning finished stills.
-- [Director's Note 011](directors-notes/dirnote_011.md) —
-  **The first thing she does is look up** (2026-12-01).
-  Why the first scene is a door and not the house.
-- [Director's Note 010](directors-notes/dirnote_010.md) —
-  **Why she gets an evolution montage** (2026-11-20).
-  The montage as a longitudinal record of the medium
-  itself.
+- [Director's Note 013](directors-notes/dirnote_013.md) — **The language travels** (2026-12-24). - [`dirnote_012.md`](dirnote_012.md) — **The level-up** (2026-12-21).
+- [Director's Note 011](directors-notes/dirnote_011.md) — **The first thing she does is look up** (2026-12-01). The opening scene of Season 1 ships: why the first scene is a door and not the house, the gaze as the smallest unit of a relationship, and slow reveal as the order of operations, published.
+- [Director's Note 010](directors-notes/dirnote_010.md) — **Why she gets an evolution montage** (2026-11-20). The montage as a longitudinal record of the medium itself: the character-first bet, the shoestring as a chosen constraint that produced the method, and why the face and world locks matter more than any single clip.
+- [Director's Note 009](directors-notes/dirnote_009.md) — **The streaming services died for the tokens** (2026-11-01). The shoestring budget, stated as a trade: HBO and Hulu cancelled so the money can pay for AI tokens as needed, and a point for Grok, whose usage can be topped up in cash when the weekly limit runs out mid-work and…
+- [Director's Note 008](directors-notes/dirnote_008.md) — **The poster that joined the rant** (2026-11-01). A public rant at Muse's creator about image and video generation that will not follow instructions, and the poster made to attach to it: four attempts, two phantom sword handles, one audit that counted handles…
+- [Director's Note 006](directors-notes/dirnote_006.md) — **A theme, paid for** (2026-10-25). The main title theme gets its receipts: subscribed, downloaded, and a written answer from Suno Support, all on one day. (Entries are published selectively, and not always in numerical order: a note whose date is the point appears on its date.) - [`dirnote_007.md`](dirnote_007.md) — **A record with a plot** (2026-10-26). The soundtrack album closes: eleven tracks with a plot, briefed from a parked car in the rain, finished at home on AirPods that needed a charging reminder, on a subscription taken out to rescue a free-plan theme.
+- [Director's Note 003](directors-notes/dirnote_003.md) — **Minor tweaks: edit first, regenerate never** (2026-10-25). The fire lesson from THE WAIL's final pass: a minor tweak goes to the edit first, because regeneration re-rolls the whole performance to change one layer.
+- [Director's Note 002](directors-notes/dirnote_002.md) — **A song, a line, a teaser** (2026-10-24). THE WAIL began as a remembered song and one line; serendipity is a production input, and it evaporates if it is not written down.
+- [Director's Note 001](directors-notes/dirnote_001.md) — **Two logs: the ship's and the captain's** (2026-10-23). Why this log exists, how it differs from the Production Log, and how the notes are written: typed on an iPhone, typos and all.
+
+[All director's notes →](directors-notes/README.md)
 
 ## Dedication
 
