@@ -2,6 +2,9 @@
 
 *2026-12-24.*
 
+Watch the stitched six-take exam on X:
+[ONE DUEL. FIVE LABS.](https://x.com/c4chaos/status/2136101337922519444)
+
 Same start frame. Same end frame. Same prompt.
 
 We gave five AI video labs the identical exam: a 10-second
