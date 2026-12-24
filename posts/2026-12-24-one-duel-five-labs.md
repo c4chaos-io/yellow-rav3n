@@ -9,6 +9,12 @@ classic samurai duel. Stillness, distance, one decisive
 exchange, mercy. Yellow Rav3n disarms a ronin in a wet
 courtyard and does not kill.
 
+![Start frame: Yellow Rav3n and a ronin at ma-ai distance in a wet courtyard, both katana drawn](../artworks/duel-test-start-frame-v1.jpg)
+
+*The start frame. Three metres of wet stone
+between them, both blades drawn, nobody has
+committed yet. This is where every lab began.*
+
 
 | Lab | Cost / published pricing | Distance canon | Disarm / ledger | Verdict |
 |---|---|---|---|---|
@@ -23,6 +29,12 @@ courtyard and does not kill.
 
 Published pricing checked 2026-12-24; plans, promos and
 regions move prices, checkout is final.
+
+![End frame: the ronin kneeling disarmed, his katana on the wet stone, her blade point raised at his face](../artworks/duel-test-end-frame-v1.jpg)
+
+*The end frame. Disarmed, kneeling, his katana
+on the stone between them, her point raised.
+Mercy, held. This is what every lab had to earn.*
 
 The lesson is not which lab won. The lesson is that a
 cinematic language, written down as rules, travels.

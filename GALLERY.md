@@ -53,6 +53,22 @@ her.
 the third still of the set.
 [Production Log 015.](production-log/prodlog_015.md)*
 
+## One duel, five labs — the exam frames
+
+[![Duel test start frame: Yellow Rav3n and a ronin at ma-ai distance in a wet courtyard, both katana drawn](artworks/duel-test-start-frame-v1.jpg)](posts/2026-12-24-one-duel-five-labs.md)
+
+*The start frame every lab received: three metres
+of wet stone between them, both blades drawn,
+nobody has committed yet.
+[The post entry.](posts/2026-12-24-one-duel-five-labs.md)*
+
+[![Duel test end frame: the ronin kneeling disarmed, his katana on the wet stone, her blade point raised at his face](artworks/duel-test-end-frame-v1.jpg)](posts/2026-12-24-one-duel-five-labs.md)
+
+*The end frame every lab had to earn: disarmed,
+kneeling, his katana on the stone between them,
+her point raised. Mercy, held.
+[Production Log 017.](production-log/prodlog_017.md)*
+
 ## The level-up — the SC2 test run
 
 [![Rain ECU: her pissed look, water streaking her face, the torii blurred behind her](artworks/sc2-rain-ecu-pissed-look.jpg)](posts/2026-12-21-the-level-up.md)
