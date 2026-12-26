@@ -20,6 +20,12 @@ and the master index to her episodes on YouTube and Twitter/X.
 
 ## Latest
 
+- 2026-12-26 — **[One Duel, Sixth Lab.](posts/2026-12-26-one-duel-sixth-lab.md)**:
+  Kling 4.5 Preview sits the same duel exam,
+  swiftest movement and the best steel clash,
+  timeline loop trimmed in the edit.
+  Updated board with pricing; video in the X post.
+
 - 2026-12-24 — **[One Duel, Five Labs.](posts/2026-12-24-one-duel-five-labs.md)**:
   same start frame, same end frame, same prompt,
   five AI video labs graded on a 10 second classic

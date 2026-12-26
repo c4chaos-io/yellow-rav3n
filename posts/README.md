@@ -7,6 +7,7 @@ announcements also get a git tag.
 
 ## Entries (newest first)
 
+- [**ONE DUEL. SIXTH LAB.**](2026-12-26-one-duel-sixth-lab.md) — 2026-12-26. Kling 4.5 Preview sits the same duel exam: swiftest movement, distance held, best steel clash, timeline looped and trimmed in the edit. Updated six-lab board with pricing; video in the X post.
 - [**ONE DUEL. FIVE LABS.**](2026-12-24-one-duel-five-labs.md) — 2026-12-24. the cinematic fighting bible sits a cross-lab exam: same start frame, same end frame, same prompt, five AI video labs, one 10 second disarm. Flash best value, Muse Video 2 best picture, Grok lame and lamest, Gemini safety-blocked.
 - [**YELLOW RAV3N LEVELS UP: ONE FACE, EVERY FRAME.**](2026-12-21-the-level-up.md) — 2026-12-21. the reference set rebuilt: one face, every frame, the canon locks that ended the drifting cousins.
 - [**SHE HAS A SHELF ON YOUTUBE.**](2026-12-05-yellow-rav3n-on-youtube.md) — 2026-12-05. the films gather on the c4chaos YouTube channel as one playlist, six videos, the whole public arc to date, with the Evolution montage uploaded today completing the shelf.
