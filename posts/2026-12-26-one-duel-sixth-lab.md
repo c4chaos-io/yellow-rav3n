@@ -15,6 +15,13 @@ One flaw: the timeline looped, end pose to start pose to end pose,
 so the disarm would not stick. An edit problem, not a choreography
 problem. The clean arc was trimmed and placed first in the reel.
 
+![Start frame: Yellow Rav3n and a ronin at ma-ai distance in a wet courtyard, both katana drawn](../artworks/duel-test-start-frame-v1.jpg)
+
+*The start frame every lab began from. Three metres of wet stone
+between them, both blades drawn, nobody has committed yet.
+Kling 4.5 Preview got this exact frame, and the same end frame,
+as the five labs before it.*
+
 Watch the stitched six-lab reel, Kling first, in the X post:
 [ONE DUEL. SIXTH LAB.](https://x.com/c4chaos/status/2136758513699529100)
 
